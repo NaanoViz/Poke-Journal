@@ -39,7 +39,12 @@ const Pokedex = () => {
   const handleCatchSubmit = async (formData) => {
     setIsSubmitting(true);
     try {
-      await addToJournal(formData);
+      await addToJournal({
+      ...formData, 
+      Type: selected.types[0].type.name, 
+      PokeID: selected.id,               
+      Sprite: selected.sprites.front_default 
+    });
       alert(`${formData.nickname} was added to your Journal!`);
       setSelected(null); 
     } catch (err) {

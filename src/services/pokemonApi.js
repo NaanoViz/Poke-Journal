@@ -1,4 +1,4 @@
-export const fetchPokemonList = async (limit = 20) => {
+export const fetchPokemonList = async (limit = 50) => {
  const response = await fetch(`https://pokeapi.co/api/v2/pokemon?limit=${limit}`);
   
   if (!response.ok) throw new Error('Failed to fetch Pokémon');

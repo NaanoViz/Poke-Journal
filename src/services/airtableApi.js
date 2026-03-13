@@ -19,6 +19,8 @@ export const addToJournal = async (pokemonData) => {
         Nickname: pokemonData.nickname,
         Notes: pokemonData.notes,
         Sprite: pokemonData.sprite,
+        Type: pokemonData.Type,  
+        PokeID: pokemonData.PokeID 
       }
     }),
   });

@@ -6,11 +6,13 @@
 }
 
 .entryCard {
+  position: relative;
   border: 2px solid #ddd;
   border-radius: 12px;
   padding: 15px;
   text-align: center;
   background: #f9f9f9;
+  overflow: hidden; 
 }
 
 .entryCard img {
@@ -37,3 +39,4 @@
   border-radius: 4px;
   cursor: pointer;
 }
+
