@@ -1,0 +1,12 @@
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  font-family: 'Montserrat', sans-serif;
+  border-bottom: 3px solid #ff0000;
+  display: inline-block;
+  margin-bottom: 20px;
+}

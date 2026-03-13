@@ -1,0 +1,50 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  background: white;
+}
+
+.card h3 {
+  font-family: 'Montserrat', sans-serif; 
+  text-transform: capitalize;
+}
+
+.status {
+  font-family: 'Open Sans', sans-serif; 
+  text-align: center;
+}
+
+.searchBar {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.searchInput {
+  padding: 12px 20px;
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.searchInput:focus {
+  border-color: #ff0000; 
+}
+
+.noResults {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  margin-top: 20px;
+}
